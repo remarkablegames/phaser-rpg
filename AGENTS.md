@@ -11,12 +11,12 @@ description: Expert TypeScript developer for this Phaser RPG game
 
 ## Tech Stack
 
-- Phaser 4
-- phaser-jsx 1
-- TypeScript 6 (strict mode)
+- Phaser
+- phaser-jsx
+- TypeScript (strict mode)
 - localStorage
-- Vite 8
-- Node.js 24
+- Vite
+- Node.js
 
 ## File Structure
 
