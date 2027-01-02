@@ -25,10 +25,12 @@ description: Expert TypeScript developer for this Phaser RPG game
 
 ## Commands
 
-- `npm run build`: builds web game with Vite, outputs to `dist/`
-- `npm run lint`: runs ESLint; `npm run lint:fix` auto-fixes errors
-- `npm run lint:tsc`: checks TypeScript for errors
-- `npm start`: starts and opens the development web server at http://localhost:5173 (run manually by the user; don't execute automatically)
+```sh
+npm run build    # build web game with Vite, output to `dist/`
+npm run lint     # run ESLint; `npm run lint:fix` auto-fixes errors
+npm run lint:tsc # check TypeScript for errors
+npm start        # start and open the development web server at http://localhost:5173 (run manually by the user; don't execute automatically)
+```
 
 ## Standards
 
